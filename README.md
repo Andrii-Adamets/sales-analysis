@@ -24,7 +24,7 @@
 ---
 
 ### **Матеріали проєкту:**
-* [Sales Analysis(Google Sheets)](https://docs.google.com/spreadsheets/d/1qsDLey9tP99UmgQqh3ntECta_rrlr3U3bfwiGlRl_DI/edit?usp=sharing) - посилання на файл з розрахунками
+* [Sales Analysis(Google Sheets)](https://docs.google.com/spreadsheets/d/1qsDLey9tP99UmgQqh3ntECta_rrlr3U3bfwiGlRl_DI/edit?usp=sharing) - посилання на файл з розрахунками.
 ---
 
 ### **Результати та бізнес-рекомендації:**
